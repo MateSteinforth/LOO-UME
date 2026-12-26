@@ -1,0 +1,13 @@
+# Ignore heavy files and build artifacts
+node_modules/
+dist/
+build/
+*.min.*
+*.log
+*.lock
+package-lock.json
+Cargo.lock
+.git/
+assets/
+videos/
+*.cube
